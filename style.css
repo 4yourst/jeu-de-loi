@@ -1,0 +1,229 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+    border: 5px solid #ff69b4;
+}
+
+h1, h2 {
+    color: #ff69b4;
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+.answer-button {
+    font-size: 1.1rem;
+    padding: 15px;
+}
+
+#answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Styles pour les réponses */
+.answer-button.correct {
+    background-color: #90ee90; /* Vert pour la bonne réponse */
+    color: #155724;
+}
+
+.answer-button.wrong {
+    background-color: #f8d7da; /* Rouge pour la mauvaise réponse */
+    color: #721c24;
+}
+
+.answer-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#score-display {
+    font-size: 2rem;
+    color: #6a5acd;
+    font-weight: bold;
+}
+/* Styles de base pour le corps de la page */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: #e0ffff; /* Fond bleu clair doux */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    overflow: hidden; /* Empêche les barres de défilement dues aux bulles */
+    position: relative; /* Nécessaire pour positionner les bulles */
+}
+
+/* Conteneur principal du quiz */
+.container {
+    background-color: rgba(255, 255, 255, 0.9); /* Fond blanc semi-transparent */
+    backdrop-filter: blur(5px); /* Effet de flou derrière la boîte */
+    padding: 2rem;
+    border-radius: 25px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 90%;
+    border: 5px solid #ff69b4;
+    z-index: 2; /* S'assure que le contenu est au-dessus des bulles */
+}
+
+/* Styles pour les titres et boutons */
+h1, h2 {
+    color: #ff69b4;
+    text-shadow: 2px 2px #fff;
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+    max-width: 300px;
+}
+
+button:hover {
+    background-color: #ff1493;
+    transform: scale(1.05);
+}
+
+.answer-button {
+    font-size: 1.1rem;
+    padding: 15px;
+}
+
+#answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Styles pour les réponses */
+.answer-button.correct {
+    background-color: #90ee90;
+    color: #155724;
+    animation: correct-answer 0.5s ease;
+}
+
+.answer-button.wrong {
+    background-color: #f8d7da;
+    color: #721c24;
+    animation: wrong-answer 0.5s ease;
+}
+
+.answer-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#score-display {
+    font-size: 2.5rem;
+    color: #6a5acd;
+    font-weight: bold;
+}
+
+/* --- Animations de bulles et de cloches --- */
+
+.animated-item {
+    position: absolute;
+    bottom: -150px; /* Commence en dehors de l'écran */
+    animation: float-up 20s linear infinite;
+    z-index: 1; /* Derrière le quiz */
+    user-select: none;
+    pointer-events: none;
+}
+
+/* Styles pour les bulles */
+.bubble {
+    font-size: 80px;
+    color: #add8e6; /* Bleu ciel */
+    opacity: 0.5;
+}
+
+/* Styles pour la cloche des droits (l'icône de cloche) */
+.bell {
+    font-size: 70px;
+    color: #ffd700; /* Jaune doré */
+    opacity: 0.7;
+}
+
+/* Définition de l'animation pour les bulles et cloches */
+@keyframes float-up {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz sur les droits des enfants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section id="difficulty-selection" class="screen">
+            <h1>Choisissez un niveau</h1>
+            <button id="easy-button" data-level="easy">Facile</button>
+            <button id="medium-button" data-level="medium">Moyen</button>
+            <button id="hard-button" data-level="hard">Difficile</button>
+        </section>
+
+        <section id="quiz-screen" class="hidden screen">
+            <h2 id="question-text"></h2>
+            <div id="answers-container">
+                </div>
+            <p id="question-counter"></p>
+        </section>
+
+        <section id="results-screen" class="hidden screen">
+            <h2 id="final-message"></h2>
+            <p>Votre score est de <span id="score-display">0</span> sur 10 !</p>
+            <button id="restart-button">Recommencer</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+   <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+    <div class="animated-item bubble" style="left: 10%; animation-delay: 0s;">🫧</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+   <div class="animated-item bell" style="left: 25%; animation-delay: 5s;">🔔</div>
+   <div class="animated-item bubble" style="left: 50%; animation-delay: 10s;">🫧</div>
+   <div class="animated-item bell" style="left: 70%; animation-delay: 15s;">🔔</div>
+</html>
